@@ -1,5 +1,5 @@
 {
- "upd": 1796644817291,
+ "upd": 1796701697799,
  "u": [
   {
    "id": "u0",
@@ -38,6 +38,16 @@
    "rombel": "A",
    "salt": "17b28ff0e89bff31",
    "h": "s:1968b0af94da21aceefb17a5cad72c44df44264b2c4d16911c0d77eac62dec02"
+  },
+  {
+   "id": "umxe5sumf55c0",
+   "nama": "safitri",
+   "user": "fitri",
+   "role": "guru",
+   "kelas": 3,
+   "rombel": "A",
+   "salt": "035626350bfc525b",
+   "h": "s:445216de27b8bb23cc63f652947db3526406ae7cecc6c183ac71e5b328918b81"
   }
  ]
 }
